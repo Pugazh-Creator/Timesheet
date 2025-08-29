@@ -1,0 +1,257 @@
+
+        * {
+            padding: 0px;
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        :root{
+            --brand-color--:#da2442;
+            --composit-color--:#2ddbbd;
+            --white-color--:#fff;
+            --toggle-color :#fff;
+            --font-color:#fff;
+            --bg-color-:#FBE9EC;
+            --h1--:43px;
+            --h2--:34px;
+            --h3--:28px;
+            --h4--:23px;
+            --para--:18px;
+            --border-radius--:20px;
+            --brand-shadow--:0 0 20px #da2442ab,
+            0 0 30px #da2442ab,
+            0 0 40px #da2442ab,
+            0 0 50px #da2442ab,
+            0 0 70px #da2442ab,
+            0 0 100px #da2442ab,
+            0 0 150px #da2442ab;
+            --opsite-shadow--:0 0 20px #24dbbdab,
+            0 0 30px #24dbbdab,
+            0 0 40px #24dbbdab,
+            0 0 50px #24dbbdab,
+            0 0 70px #24dbbdab,
+            0 0 100px #24dbbdab,
+            0 0 150px #24dbbdab;
+        
+            --tran-03:all 0.2s ease;
+            --tran-04:all 0.3s ease;
+            --tran-05:all 0.4s ease;
+            --tran-06:all 0.5s ease;
+        }
+
+        body {
+            /* background: var(--bg-color-); */
+            background: url('../images/bg-12.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            
+        }
+
+        .parent {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 100vh;
+            gap: 10%;
+        }
+
+        .left,
+        .right {
+            width: 30%;
+            display:flex;
+            flex-direction:column;
+            align-items: center;
+            justify-content: center;
+            /* border: 2px solid red; */
+            /* color: #9a9a9a; */
+        }
+
+        .right {
+            width: 20%;
+            /* border: 2px solid white; */
+            background:transparent;
+            padding: 4% 3%;
+            box-shadow: 0 0 20px #44444457; 
+            border-radius: 20px;
+            backdrop-filter: blur(2px);
+
+        }
+
+        .input-box {
+            position: relative;
+            width: 100%;
+            height: 50px;
+            margin: 7% 0px;
+            /* background-color: green; */
+        }
+
+        form>div,
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 0px;
+            /* border: 2px solid red; */
+        }
+
+        form {
+            width: 100%;
+            background: transparent;
+            margin-top: -50px;
+        }
+
+        .input-box input {
+            width: 93%;
+            height: 100%;
+            background: transparent;
+            border: none;
+            outline: none;
+            border-bottom: 3px solid #444;
+            color: #444;
+            transition: .5s;
+            font-weight: 500;
+            font-size: 20px;
+            padding-right: 30px;
+            letter-spacing: 1px;
+        }
+        .input-box input:focus,.input-box input:user-valid{
+            border-bottom-color: var(--brand-color--);
+        }
+
+        .input-box .lable {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            transform: translateY(-50%);
+            font-size: 18px;
+            color: #444;
+            pointer-events: none;
+            transition: .5s;
+        }
+
+        .input-box input:focus~label,.input-box input:user-valid~label {
+            transform: translateY(-40px);
+            color:var(--brand-color--);
+        }
+
+        .input-box i {
+            position: absolute;
+            top: 50%;
+            right: 0;
+            transform: translateY(-50%);
+            color: #444;
+            font-size: 25px;
+        }
+
+        .input-box input:focus~i,
+        .input-box input:user-valid~i
+         {
+            color: var(--brand-color--);
+        }
+
+        button {
+            position: relative;
+            width: 50%;
+            height: 45px;
+            background:  var(--brand-color--);
+            border: none;
+            outline: none;
+            border-radius: 40px;
+            cursor: pointer;
+            font-size: 18px;
+            color: var(--white-color--);
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            margin: auto;
+            transition: 1s;
+        }
+        button:hover,
+        button:active{
+            border: 2px solid var(--brand-color--);
+            background: transparent;
+            color:var(--brand-color--);
+        }
+        .log {
+            color: #da2442;
+            text-align: center;
+            font-size: 32px;
+        }
+        .error-text {
+            position: absolute;
+            bottom: -25px;
+            color: var(--brand-color--);
+
+        }
+        .error-box
+        {
+            /* background:rgba(255, 255, 255, 0.7); */
+            color: var(--brand-color--);
+            height: 40px;
+            width: 100%;
+            margin:10px auto;
+            text-align: center;
+            font-size: 18px;
+            font-weight: 600;
+        }
+        .logmsg{
+            font-size: 52px;
+            font-weight: 700;
+            color:var(--brand-color--);
+            text-align: center;
+        }
+        .logpara{
+            color: var(--brand-color--);
+            text-align: center;
+            word-spacing: 1px;
+            padding: 10px 0px;
+            font-size: 18px;
+        }
+        .right img{
+            /* box-shadow: 0 0 30px #fff; */
+            width: 200px;
+            height: 80px;
+            padding: 15px 10px;
+            border-radius: 5px;
+            margin: 0px auto ;
+            /* background: #ffffff2d; */
+            backdrop-filter: blur(10px);
+        }
+        .left{
+            gap: 5px;
+        }
+
+        .forgot-pass{
+            margin-top: 20px;
+            text-align: left;
+            width: 100%;
+            color: #444;
+            font-size: 16px;
+        }
+        .forgot-pass a{
+            color: #444;
+            font-weight: 300;
+        }
+        .footer{
+            position: fixed;
+            bottom: 10px; right: 10px;
+        }
+
+        @media only screen and (max-width: 768px) {
+            .parent {
+                margin:90px auto;
+                padding: 0px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+            }
+            .form{
+                width: 90%;
+                padding: 0px;
+            }
+            .left,
+            .right{
+                width: 70%;
+            }
+        }
