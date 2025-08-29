@@ -19,6 +19,7 @@ class Auth extends BaseController
     public function __construct()
     {
         helper(['url', 'form']);
+        // adad 
     }
 
     public function index()
